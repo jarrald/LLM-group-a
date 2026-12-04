@@ -10,7 +10,7 @@ The notebook reports training, validation, and test metrics and plots prediction
 The data split used two calls to \texttt{train\_test\_split} with \texttt{random\_state=42}.
 It first held out 75 test rows (15\%), then took 64 of the remaining 425 rows (15\% of the remainder) for validation, leaving 361 training rows.
 The actual train/validation/test shares were 72.2\%/12.8\%/15.0\%.
-On all 75 test rows, the manual model achieved $R^2=0.9764$, RMSE $=27.2895$, and MAE $=20.3146$.
+On all 75 test rows, the manual model achieved $R^2=0.9764$ and MAE $=20.3146$.
 Fitting on the training rows gave
 \begin{equation}
 \widehat{\mathrm{Revenue}}=21.2581\,\mathrm{Temperature}+49.8138.
